@@ -4,11 +4,11 @@ plugins {
 }
 android {
     namespace = "com.pill.bar"
-    compileSdk = 34
+    compileSdk = 35
     defaultConfig {
         applicationId = "com.pill.bar"
-        minSdk = 30
-        targetSdk = 34
+        minSdk = 29
+        targetSdk = 35
         versionCode = 1
         versionName = "1.0"
     }
@@ -17,4 +17,7 @@ android {
         targetCompatibility = JavaVersion.VERSION_17
     }
     kotlinOptions { jvmTarget = "17" }
+}
+dependencies {
+    implementation("androidx.core:core-ktx:1.13.1")
 }
